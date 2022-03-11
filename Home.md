@@ -17,9 +17,9 @@ This project is about finding a partner with the same interest in starter Pokemo
 * Make a logout
 
 ## Front-End
-*Check to see if the passwords are the same.
-*Check to see if every field has been filled.
-*Check to see if someone is the right age (18+).
+* Check to see if the passwords are the same.
+* Check to see if every field has been filled.
+* Check to see if someone is the right age (18+).
 
 ## Back-end
 For the Back-end I made two things possible
