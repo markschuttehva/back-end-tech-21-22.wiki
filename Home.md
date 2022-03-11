@@ -1,13 +1,18 @@
 # Welcome to the project tech wiki!
 ## About
-This project will be used for my back-end and front-end skills. In this project the purpose was to make an register & login function using node.js. This will be done with javascript using Mongodb and Heroku. In this wiki you can see what kind of packages I have used, my sources and things that I dit in this course. 
+This project will be used for my back-end and front-end skills. In this project the purpose was to make a register & login function using node.js. This will be done with javascript using Mongodb and Heroku. In this wiki you can see what kind of packages I have used, my sources and things that I dit in this course. 
 
 This project is about finding a partner with the same interest in starter Pokemon. When you're about to register you can pick either Bulbasaur, Charmander or Squirtle. When logged in you can see which pokemon you picked.
+<section float="left">
+<img src="https://github.com/markschuttehva/back-end-tech-21-22/blob/main/public/images/bulbasaur.png" width="150" alt="Bulbasaur">
+<img src="https://github.com/markschuttehva/back-end-tech-21-22/blob/main/public/images/Charmander.png" width="150" alt="Charmander">
+<img src="https://github.com/markschuttehva/back-end-tech-21-22/blob/main/public/images/squirtle.png" width="150" alt="Squirtle">
+</section>
+***
 
-
-Things I would like to do when continueing this project: 
+## Things I would like to do when continuing this project:
 * Showing people that got the same interest in starter pokemon
-* Adding an immage as profile picture
+* Adding an image as profile picture
 * Make a logout
 
 ## Front-End
