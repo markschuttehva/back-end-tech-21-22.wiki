@@ -8,6 +8,7 @@ This project is about finding a partner with the same interest in starter Pokemo
 <img src="https://github.com/markschuttehva/back-end-tech-21-22/blob/main/public/images/Charmander.png" width="150" alt="Charmander">
 <img src="https://github.com/markschuttehva/back-end-tech-21-22/blob/main/public/images/squirtle.png" width="150" alt="Squirtle">
 </section>
+
 ***
 
 ## Things I would like to do when continuing this project:
@@ -16,11 +17,20 @@ This project is about finding a partner with the same interest in starter Pokemo
 * Make a logout
 
 ## Front-End
+*Check to see if the passwords are the same.
+*Check to see if every field has been filled.
+*Check to see if someone is the right age (18+).
 
 ## Back-end
 For the Back-end I made two things possible
 1. Register - Putting values in the database using a form
 2. Login - Using a session and receiving data from the database
+
+## Build with
+- HTML (Handlebars)
+- CSS 
+- Javascript
+
 
 ## Npm packages used:
 * Bcrypt - For using encrypted passwords stored in the database
