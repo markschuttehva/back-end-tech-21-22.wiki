@@ -54,11 +54,11 @@ For the Back-end I made two things possible
 * https://id.heroku.com/
 * https://stackoverflow.com/
 
-### Documentation
+### Documentation used:
 * https://expressjs.com/en/api.html
 * https://www.npmjs.com/package/bcrypt
 * https://www.npmjs.com/package/express-handlebars
 
-### Youtube
+### Youtube:
 * https://www.youtube.com/watch?v=MxfxiR8TVNU&ab_channel=JonnyKalambay
 * https://www.youtube.com/watch?v=-RCnNyD0L-s&ab_channel=WebDevSimplified
